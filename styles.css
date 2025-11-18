@@ -1,0 +1,86 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: "Open Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    text-rendering: optimizeLegibility;
+    background-color: #e8e8e8;
+}
+
+.container {
+    display: flex;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.iphone-image {
+    height: 500px;
+    width: auto;
+}
+
+.giveaway-box {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding-left: 100px;
+}
+
+h2 {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #0651bb;
+    margin-bottom: 5px;
+}
+
+h4 {
+    letter-spacing: 1px;
+    font-size: .9rem;
+    margin-bottom: 5px;
+}
+
+p {
+    font-size: .9rem;
+    letter-spacing: 1px;
+    line-height: 145%;
+    font-weight: 350;
+    color: #393939;
+}
+
+.clock-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.time-box {
+    background: #091968;
+    color: #fff;
+    padding: 20px 25px;
+    border-radius: 10px;
+    text-align: center;
+    min-width: 100px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.time-box span {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.time-box p {
+    margin-top: 5px;
+    font-size: .9rem;
+    opacity: .8;
+    letter-spacing: 1px;
+    color: #fff;
+    text-transform: uppercase;
+}
